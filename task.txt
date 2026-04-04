@@ -1,0 +1,9 @@
+Create a URL SHORTNER -> that takes a valid url and then create a short url which will redirect the user to the previouly given url.
+Also keep the track of the visits/clicks on the url
+Routes : 
+    1. POST /URL => generate the shortend url by taking the main url
+    2. GET /:id => Redirects the user to the original url
+    3. GET /URL/analytics/:id -> returns the click of the provided shortened id
+
+generate both frontend and backend for it and also maintain git for it
+USE NANO IF TO GENERATE short url.
